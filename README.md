@@ -9,8 +9,7 @@
 
 ---
 
-## TL;DR for Recruiters
-
+## Project Overview
 | | |
 |---|---|
 | **Problem** | Retail data arrives as separate raw files, in new batches over time. It is not ready for reporting: there are no history tracking, no data quality checks and no single model to query. |
